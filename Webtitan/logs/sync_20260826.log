@@ -1,0 +1,1511 @@
+2026-08-26 08:25:54 [INFO] [root]: Fechas a procesar (1): ['2026-08-25']
+2026-08-26 08:25:54 [INFO] [webtitan.auth]: Access token vigente en archivo de tokens.
+2026-08-26 08:25:54 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 08:25:54 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 08:25:54 [INFO] [webtitan.sync]:  Fecha: 2026-08-25 | Cliente ID: 18197
+2026-08-26 08:25:54 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 08:25:55 [INFO] [webtitan.sync]: Resumen general guardado: 1971052 solicitudes (1848400 permitidas, 122652 bloqueadas)
+2026-08-26 08:25:58 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 70 registros.
+2026-08-26 08:26:04 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 3000 registros.
+2026-08-26 08:26:05 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-25...
+2026-08-26 08:26:30 [INFO] [webtitan.sync]: Progreso historial 2026-08-25: 10000 / 1971297 registros procesados.
+2026-08-26 08:26:57 [INFO] [webtitan.sync]: Progreso historial 2026-08-25: 20000 / 1971297 registros procesados.
+2026-08-26 08:27:26 [INFO] [webtitan.sync]: Progreso historial 2026-08-25: 30000 / 1971297 registros procesados.
+2026-08-26 08:27:56 [INFO] [webtitan.sync]: Progreso historial 2026-08-25: 40000 / 1971297 registros procesados.
+2026-08-26 08:28:25 [INFO] [webtitan.sync]: Progreso historial 2026-08-25: 50000 / 1971297 registros procesados.
+2026-08-26 08:28:59 [INFO] [webtitan.sync]: Progreso historial 2026-08-25: 60000 / 1971297 registros procesados.
+2026-08-26 08:29:38 [INFO] [webtitan.sync]: Progreso historial 2026-08-25: 70000 / 1971297 registros procesados.
+2026-08-26 08:30:14 [INFO] [webtitan.sync]: Progreso historial 2026-08-25: 80000 / 1971297 registros procesados.
+2026-08-26 08:30:53 [INFO] [webtitan.sync]: Progreso historial 2026-08-25: 90000 / 1971297 registros procesados.
+2026-08-26 08:31:31 [INFO] [webtitan.sync]: Progreso historial 2026-08-25: 100000 / 1971297 registros procesados.
+2026-08-26 08:32:09 [INFO] [webtitan.sync]: Progreso historial 2026-08-25: 110000 / 1971297 registros procesados.
+2026-08-26 08:32:49 [INFO] [webtitan.sync]: Progreso historial 2026-08-25: 120000 / 1971297 registros procesados.
+2026-08-26 08:33:30 [INFO] [webtitan.sync]: Progreso historial 2026-08-25: 130000 / 1971297 registros procesados.
+2026-08-26 08:34:12 [INFO] [webtitan.sync]: Progreso historial 2026-08-25: 140000 / 1971297 registros procesados.
+2026-08-26 08:34:56 [INFO] [webtitan.sync]: Progreso historial 2026-08-25: 150000 / 1971297 registros procesados.
+2026-08-26 08:34:56 [INFO] [webtitan.sync]: Historial completado: 150000 registros guardados en PostgreSQL.
+2026-08-26 08:34:56 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 08:34:56 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-25: {'resumen': 1, 'sedes': 0, 'categorias': 70, 'dominios': 3000, 'usuarios': 0, 'historial': 150000}
+2026-08-26 08:34:56 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 08:34:56 [INFO] [root]: Fecha 2026-08-25 procesada con éxito. Total registros: 153071
+2026-08-26 08:34:56 [INFO] [root]: Proceso ETL completado. Registros totales procesados: 153071
+2026-08-26 09:02:12 [INFO] [root]: Fechas a procesar (49): ['2026-07-01', '2026-07-02', '2026-07-03', '2026-07-04', '2026-07-05', '2026-07-06', '2026-07-07', '2026-07-08', '2026-07-09', '2026-07-10', '2026-07-11', '2026-07-12', '2026-07-13', '2026-07-14', '2026-07-15', '2026-07-16', '2026-07-17', '2026-07-18', '2026-07-19', '2026-07-20', '2026-07-21', '2026-07-22', '2026-07-23', '2026-07-24', '2026-07-25', '2026-07-26', '2026-07-27', '2026-07-28', '2026-07-29', '2026-07-30', '2026-07-31', '2026-08-01', '2026-08-02', '2026-08-03', '2026-08-04', '2026-08-05', '2026-08-06', '2026-08-07', '2026-08-08', '2026-08-09', '2026-08-10', '2026-08-11', '2026-08-12', '2026-08-13', '2026-08-14', '2026-08-15', '2026-08-16', '2026-08-17', '2026-08-18']
+2026-08-26 09:02:12 [INFO] [webtitan.auth]: Access token vigente en archivo de tokens.
+2026-08-26 09:02:12 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:12 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:02:12 [INFO] [webtitan.sync]:  Fecha: 2026-07-01 | Cliente ID: 18197
+2026-08-26 09:02:12 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:14 [INFO] [webtitan.sync]: Resumen general guardado: 1574895 solicitudes (1485279 permitidas, 89616 bloqueadas)
+2026-08-26 09:02:16 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:02:17 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:02:18 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-01...
+2026-08-26 09:02:18 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:02:18 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:18 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-01: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:02:18 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:18 [INFO] [root]: Fecha 2026-07-01 procesada con éxito. Total registros: 1
+2026-08-26 09:02:18 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:18 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:02:18 [INFO] [webtitan.sync]:  Fecha: 2026-07-02 | Cliente ID: 18197
+2026-08-26 09:02:18 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:19 [INFO] [webtitan.sync]: Resumen general guardado: 1545374 solicitudes (1445040 permitidas, 100334 bloqueadas)
+2026-08-26 09:02:21 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:02:22 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:02:23 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-02...
+2026-08-26 09:02:24 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:02:24 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:24 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-02: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:02:24 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:24 [INFO] [root]: Fecha 2026-07-02 procesada con éxito. Total registros: 1
+2026-08-26 09:02:24 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:24 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:02:24 [INFO] [webtitan.sync]:  Fecha: 2026-07-03 | Cliente ID: 18197
+2026-08-26 09:02:24 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:24 [INFO] [webtitan.sync]: Resumen general guardado: 1305181 solicitudes (1223838 permitidas, 81343 bloqueadas)
+2026-08-26 09:02:26 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:02:27 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:02:28 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-03...
+2026-08-26 09:02:28 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:02:28 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:28 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-03: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:02:28 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:28 [INFO] [root]: Fecha 2026-07-03 procesada con éxito. Total registros: 1
+2026-08-26 09:02:28 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:28 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:02:28 [INFO] [webtitan.sync]:  Fecha: 2026-07-04 | Cliente ID: 18197
+2026-08-26 09:02:28 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:29 [INFO] [webtitan.sync]: Resumen general guardado: 2284796 solicitudes (2189576 permitidas, 95220 bloqueadas)
+2026-08-26 09:02:30 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:02:31 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:02:34 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-04...
+2026-08-26 09:02:34 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:02:34 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:34 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-04: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:02:34 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:34 [INFO] [root]: Fecha 2026-07-04 procesada con éxito. Total registros: 1
+2026-08-26 09:02:34 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:34 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:02:34 [INFO] [webtitan.sync]:  Fecha: 2026-07-05 | Cliente ID: 18197
+2026-08-26 09:02:34 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:35 [INFO] [webtitan.sync]: Resumen general guardado: 1206934 solicitudes (1129114 permitidas, 77820 bloqueadas)
+2026-08-26 09:02:36 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:02:37 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:02:38 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-05...
+2026-08-26 09:02:38 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:02:38 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:38 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-05: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:02:38 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:38 [INFO] [root]: Fecha 2026-07-05 procesada con éxito. Total registros: 1
+2026-08-26 09:02:38 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:38 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:02:38 [INFO] [webtitan.sync]:  Fecha: 2026-07-06 | Cliente ID: 18197
+2026-08-26 09:02:38 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:39 [INFO] [webtitan.sync]: Resumen general guardado: 1616780 solicitudes (1519622 permitidas, 97158 bloqueadas)
+2026-08-26 09:02:40 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:02:41 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:02:42 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-06...
+2026-08-26 09:02:42 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:02:42 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:42 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-06: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:02:42 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:42 [INFO] [root]: Fecha 2026-07-06 procesada con éxito. Total registros: 1
+2026-08-26 09:02:42 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:42 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:02:42 [INFO] [webtitan.sync]:  Fecha: 2026-07-07 | Cliente ID: 18197
+2026-08-26 09:02:42 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:43 [INFO] [webtitan.sync]: Resumen general guardado: 1791104 solicitudes (1664637 permitidas, 126467 bloqueadas)
+2026-08-26 09:02:45 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:02:46 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:02:47 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-07...
+2026-08-26 09:02:47 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:02:47 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:47 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-07: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:02:47 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:47 [INFO] [root]: Fecha 2026-07-07 procesada con éxito. Total registros: 1
+2026-08-26 09:02:47 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:47 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:02:47 [INFO] [webtitan.sync]:  Fecha: 2026-07-08 | Cliente ID: 18197
+2026-08-26 09:02:47 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:48 [INFO] [webtitan.sync]: Resumen general guardado: 1619447 solicitudes (1519610 permitidas, 99837 bloqueadas)
+2026-08-26 09:02:50 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:02:51 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:02:52 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-08...
+2026-08-26 09:02:53 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:02:53 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:53 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-08: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:02:53 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:53 [INFO] [root]: Fecha 2026-07-08 procesada con éxito. Total registros: 1
+2026-08-26 09:02:53 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:53 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:02:53 [INFO] [webtitan.sync]:  Fecha: 2026-07-09 | Cliente ID: 18197
+2026-08-26 09:02:53 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:53 [INFO] [webtitan.sync]: Resumen general guardado: 1731366 solicitudes (1620661 permitidas, 110705 bloqueadas)
+2026-08-26 09:02:55 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:02:56 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:02:57 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-09...
+2026-08-26 09:02:57 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:02:57 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:57 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-09: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:02:57 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:57 [INFO] [root]: Fecha 2026-07-09 procesada con éxito. Total registros: 1
+2026-08-26 09:02:57 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:57 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:02:57 [INFO] [webtitan.sync]:  Fecha: 2026-07-10 | Cliente ID: 18197
+2026-08-26 09:02:57 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:02:58 [INFO] [webtitan.sync]: Resumen general guardado: 1776892 solicitudes (1675945 permitidas, 100947 bloqueadas)
+2026-08-26 09:03:00 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:03:01 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:03:02 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-10...
+2026-08-26 09:03:02 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:03:02 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:02 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-10: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:03:02 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:02 [INFO] [root]: Fecha 2026-07-10 procesada con éxito. Total registros: 1
+2026-08-26 09:03:02 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:02 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:03:02 [INFO] [webtitan.sync]:  Fecha: 2026-07-11 | Cliente ID: 18197
+2026-08-26 09:03:02 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:02 [INFO] [webtitan.sync]: Resumen general guardado: 1567750 solicitudes (1474431 permitidas, 93319 bloqueadas)
+2026-08-26 09:03:04 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:03:05 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:03:06 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-11...
+2026-08-26 09:03:06 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:03:06 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:06 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-11: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:03:06 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:06 [INFO] [root]: Fecha 2026-07-11 procesada con éxito. Total registros: 1
+2026-08-26 09:03:06 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:06 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:03:06 [INFO] [webtitan.sync]:  Fecha: 2026-07-12 | Cliente ID: 18197
+2026-08-26 09:03:06 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:06 [INFO] [webtitan.sync]: Resumen general guardado: 1414005 solicitudes (1336302 permitidas, 77703 bloqueadas)
+2026-08-26 09:03:08 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:03:09 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:03:10 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-12...
+2026-08-26 09:03:10 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:03:10 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:10 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-12: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:03:10 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:10 [INFO] [root]: Fecha 2026-07-12 procesada con éxito. Total registros: 1
+2026-08-26 09:03:10 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:10 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:03:10 [INFO] [webtitan.sync]:  Fecha: 2026-07-13 | Cliente ID: 18197
+2026-08-26 09:03:10 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:10 [INFO] [webtitan.sync]: Resumen general guardado: 1377656 solicitudes (1314964 permitidas, 62692 bloqueadas)
+2026-08-26 09:03:12 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:03:13 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:03:14 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-13...
+2026-08-26 09:03:14 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:03:14 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:14 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-13: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:03:14 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:14 [INFO] [root]: Fecha 2026-07-13 procesada con éxito. Total registros: 1
+2026-08-26 09:03:14 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:14 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:03:14 [INFO] [webtitan.sync]:  Fecha: 2026-07-14 | Cliente ID: 18197
+2026-08-26 09:03:14 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:14 [INFO] [webtitan.sync]: Resumen general guardado: 1704520 solicitudes (1602873 permitidas, 101647 bloqueadas)
+2026-08-26 09:03:16 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:03:17 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:03:17 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-14...
+2026-08-26 09:03:18 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:03:18 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:18 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-14: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:03:18 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:18 [INFO] [root]: Fecha 2026-07-14 procesada con éxito. Total registros: 1
+2026-08-26 09:03:18 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:18 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:03:18 [INFO] [webtitan.sync]:  Fecha: 2026-07-15 | Cliente ID: 18197
+2026-08-26 09:03:18 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:19 [INFO] [webtitan.sync]: Resumen general guardado: 1670517 solicitudes (1566916 permitidas, 103601 bloqueadas)
+2026-08-26 09:03:20 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:03:21 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:03:22 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-15...
+2026-08-26 09:03:22 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:03:22 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:22 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-15: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:03:22 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:22 [INFO] [root]: Fecha 2026-07-15 procesada con éxito. Total registros: 1
+2026-08-26 09:03:22 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:22 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:03:22 [INFO] [webtitan.sync]:  Fecha: 2026-07-16 | Cliente ID: 18197
+2026-08-26 09:03:22 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:23 [INFO] [webtitan.sync]: Resumen general guardado: 1652843 solicitudes (1553618 permitidas, 99225 bloqueadas)
+2026-08-26 09:03:25 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:03:26 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:03:27 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-16...
+2026-08-26 09:03:28 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:03:28 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:28 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-16: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:03:28 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:28 [INFO] [root]: Fecha 2026-07-16 procesada con éxito. Total registros: 1
+2026-08-26 09:03:28 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:28 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:03:28 [INFO] [webtitan.sync]:  Fecha: 2026-07-17 | Cliente ID: 18197
+2026-08-26 09:03:28 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:28 [INFO] [webtitan.sync]: Resumen general guardado: 1653661 solicitudes (1556386 permitidas, 97275 bloqueadas)
+2026-08-26 09:03:30 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:03:32 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:03:33 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-17...
+2026-08-26 09:03:33 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:03:33 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:33 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-17: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:03:33 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:33 [INFO] [root]: Fecha 2026-07-17 procesada con éxito. Total registros: 1
+2026-08-26 09:03:33 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:33 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:03:33 [INFO] [webtitan.sync]:  Fecha: 2026-07-18 | Cliente ID: 18197
+2026-08-26 09:03:33 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:34 [INFO] [webtitan.sync]: Resumen general guardado: 1765706 solicitudes (1661725 permitidas, 103981 bloqueadas)
+2026-08-26 09:03:35 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:03:36 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:03:37 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-18...
+2026-08-26 09:03:37 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:03:37 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:37 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-18: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:03:37 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:37 [INFO] [root]: Fecha 2026-07-18 procesada con éxito. Total registros: 1
+2026-08-26 09:03:37 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:37 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:03:37 [INFO] [webtitan.sync]:  Fecha: 2026-07-19 | Cliente ID: 18197
+2026-08-26 09:03:37 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:38 [INFO] [webtitan.sync]: Resumen general guardado: 1486080 solicitudes (1394404 permitidas, 91676 bloqueadas)
+2026-08-26 09:03:40 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:03:41 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:03:42 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-19...
+2026-08-26 09:03:42 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:03:42 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:42 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-19: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:03:42 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:42 [INFO] [root]: Fecha 2026-07-19 procesada con éxito. Total registros: 1
+2026-08-26 09:03:42 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:42 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:03:42 [INFO] [webtitan.sync]:  Fecha: 2026-07-20 | Cliente ID: 18197
+2026-08-26 09:03:42 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:43 [INFO] [webtitan.sync]: Resumen general guardado: 1294459 solicitudes (1214213 permitidas, 80246 bloqueadas)
+2026-08-26 09:03:44 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:03:45 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:03:47 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-20...
+2026-08-26 09:03:47 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:03:47 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:47 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-20: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:03:47 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:47 [INFO] [root]: Fecha 2026-07-20 procesada con éxito. Total registros: 1
+2026-08-26 09:03:47 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:47 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:03:47 [INFO] [webtitan.sync]:  Fecha: 2026-07-21 | Cliente ID: 18197
+2026-08-26 09:03:47 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:47 [INFO] [webtitan.sync]: Resumen general guardado: 1845332 solicitudes (1735856 permitidas, 109476 bloqueadas)
+2026-08-26 09:03:49 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:03:50 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:03:51 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-21...
+2026-08-26 09:03:51 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:03:51 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:51 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-21: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:03:51 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:51 [INFO] [root]: Fecha 2026-07-21 procesada con éxito. Total registros: 1
+2026-08-26 09:03:51 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:51 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:03:51 [INFO] [webtitan.sync]:  Fecha: 2026-07-22 | Cliente ID: 18197
+2026-08-26 09:03:51 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:52 [INFO] [webtitan.sync]: Resumen general guardado: 1929164 solicitudes (1819523 permitidas, 109641 bloqueadas)
+2026-08-26 09:03:53 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:03:54 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:03:55 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-22...
+2026-08-26 09:03:56 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:03:56 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:56 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-22: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:03:56 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:56 [INFO] [root]: Fecha 2026-07-22 procesada con éxito. Total registros: 1
+2026-08-26 09:03:56 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:56 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:03:56 [INFO] [webtitan.sync]:  Fecha: 2026-07-23 | Cliente ID: 18197
+2026-08-26 09:03:56 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:03:56 [INFO] [webtitan.sync]: Resumen general guardado: 1836978 solicitudes (1727310 permitidas, 109668 bloqueadas)
+2026-08-26 09:03:57 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:03:59 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:04:00 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-23...
+2026-08-26 09:04:01 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:04:01 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:01 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-23: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:04:01 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:01 [INFO] [root]: Fecha 2026-07-23 procesada con éxito. Total registros: 1
+2026-08-26 09:04:01 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:01 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:04:01 [INFO] [webtitan.sync]:  Fecha: 2026-07-24 | Cliente ID: 18197
+2026-08-26 09:04:01 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:01 [INFO] [webtitan.sync]: Resumen general guardado: 1881402 solicitudes (1763420 permitidas, 117982 bloqueadas)
+2026-08-26 09:04:03 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:04:04 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:04:05 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-24...
+2026-08-26 09:04:06 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:04:06 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:06 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-24: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:04:06 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:06 [INFO] [root]: Fecha 2026-07-24 procesada con éxito. Total registros: 1
+2026-08-26 09:04:06 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:06 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:04:06 [INFO] [webtitan.sync]:  Fecha: 2026-07-25 | Cliente ID: 18197
+2026-08-26 09:04:06 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:06 [INFO] [webtitan.sync]: Resumen general guardado: 1787379 solicitudes (1683320 permitidas, 104059 bloqueadas)
+2026-08-26 09:04:08 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:04:09 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:04:10 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-25...
+2026-08-26 09:04:10 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:04:10 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:10 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-25: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:04:10 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:10 [INFO] [root]: Fecha 2026-07-25 procesada con éxito. Total registros: 1
+2026-08-26 09:04:10 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:10 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:04:10 [INFO] [webtitan.sync]:  Fecha: 2026-07-26 | Cliente ID: 18197
+2026-08-26 09:04:10 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:11 [INFO] [webtitan.sync]: Resumen general guardado: 1494628 solicitudes (1410567 permitidas, 84061 bloqueadas)
+2026-08-26 09:04:12 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:04:13 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:04:14 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-26...
+2026-08-26 09:04:14 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:04:14 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:14 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-26: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:04:14 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:14 [INFO] [root]: Fecha 2026-07-26 procesada con éxito. Total registros: 1
+2026-08-26 09:04:14 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:14 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:04:14 [INFO] [webtitan.sync]:  Fecha: 2026-07-27 | Cliente ID: 18197
+2026-08-26 09:04:14 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:15 [INFO] [webtitan.sync]: Resumen general guardado: 1741590 solicitudes (1649484 permitidas, 92106 bloqueadas)
+2026-08-26 09:04:16 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:04:17 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:04:18 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-27...
+2026-08-26 09:04:18 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:04:18 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:18 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-27: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:04:18 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:18 [INFO] [root]: Fecha 2026-07-27 procesada con éxito. Total registros: 1
+2026-08-26 09:04:18 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:18 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:04:18 [INFO] [webtitan.sync]:  Fecha: 2026-07-28 | Cliente ID: 18197
+2026-08-26 09:04:18 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:19 [INFO] [webtitan.sync]: Resumen general guardado: 1987784 solicitudes (1858034 permitidas, 129750 bloqueadas)
+2026-08-26 09:04:20 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:04:22 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:04:22 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-28...
+2026-08-26 09:04:23 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:04:23 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:23 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-28: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:04:23 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:23 [INFO] [root]: Fecha 2026-07-28 procesada con éxito. Total registros: 1
+2026-08-26 09:04:23 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:23 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:04:23 [INFO] [webtitan.sync]:  Fecha: 2026-07-29 | Cliente ID: 18197
+2026-08-26 09:04:23 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:23 [INFO] [webtitan.sync]: Resumen general guardado: 1998316 solicitudes (1884225 permitidas, 114091 bloqueadas)
+2026-08-26 09:04:25 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:04:26 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:04:27 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-29...
+2026-08-26 09:04:27 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:04:27 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:27 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-29: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:04:27 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:27 [INFO] [root]: Fecha 2026-07-29 procesada con éxito. Total registros: 1
+2026-08-26 09:04:27 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:27 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:04:27 [INFO] [webtitan.sync]:  Fecha: 2026-07-30 | Cliente ID: 18197
+2026-08-26 09:04:27 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:28 [INFO] [webtitan.sync]: Resumen general guardado: 1886539 solicitudes (1776674 permitidas, 109865 bloqueadas)
+2026-08-26 09:04:29 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:04:31 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:04:32 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-30...
+2026-08-26 09:04:32 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:04:32 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:32 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-30: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:04:32 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:32 [INFO] [root]: Fecha 2026-07-30 procesada con éxito. Total registros: 1
+2026-08-26 09:04:32 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:32 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:04:32 [INFO] [webtitan.sync]:  Fecha: 2026-07-31 | Cliente ID: 18197
+2026-08-26 09:04:32 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:32 [INFO] [webtitan.sync]: Resumen general guardado: 2146870 solicitudes (2031034 permitidas, 115836 bloqueadas)
+2026-08-26 09:04:34 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:04:35 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:04:36 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-31...
+2026-08-26 09:04:36 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:04:36 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:36 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-31: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:04:36 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:36 [INFO] [root]: Fecha 2026-07-31 procesada con éxito. Total registros: 1
+2026-08-26 09:04:36 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:36 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:04:36 [INFO] [webtitan.sync]:  Fecha: 2026-08-01 | Cliente ID: 18197
+2026-08-26 09:04:36 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:37 [INFO] [webtitan.sync]: Resumen general guardado: 1721211 solicitudes (1623651 permitidas, 97560 bloqueadas)
+2026-08-26 09:04:39 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:04:40 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:04:40 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-01...
+2026-08-26 09:04:41 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:04:41 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:41 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-01: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:04:41 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:41 [INFO] [root]: Fecha 2026-08-01 procesada con éxito. Total registros: 1
+2026-08-26 09:04:41 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:41 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:04:41 [INFO] [webtitan.sync]:  Fecha: 2026-08-02 | Cliente ID: 18197
+2026-08-26 09:04:41 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:41 [INFO] [webtitan.sync]: Resumen general guardado: 1504020 solicitudes (1426424 permitidas, 77596 bloqueadas)
+2026-08-26 09:04:42 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:04:43 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:04:44 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-02...
+2026-08-26 09:04:45 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:04:45 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:45 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-02: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:04:45 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:45 [INFO] [root]: Fecha 2026-08-02 procesada con éxito. Total registros: 1
+2026-08-26 09:04:45 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:45 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:04:45 [INFO] [webtitan.sync]:  Fecha: 2026-08-03 | Cliente ID: 18197
+2026-08-26 09:04:45 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:47 [INFO] [webtitan.sync]: Resumen general guardado: 1834089 solicitudes (1724513 permitidas, 109576 bloqueadas)
+2026-08-26 09:04:49 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:04:50 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:04:51 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-03...
+2026-08-26 09:04:51 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:04:51 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:51 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-03: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:04:51 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:51 [INFO] [root]: Fecha 2026-08-03 procesada con éxito. Total registros: 1
+2026-08-26 09:04:51 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:51 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:04:51 [INFO] [webtitan.sync]:  Fecha: 2026-08-04 | Cliente ID: 18197
+2026-08-26 09:04:51 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:52 [INFO] [webtitan.sync]: Resumen general guardado: 2022701 solicitudes (1899214 permitidas, 123487 bloqueadas)
+2026-08-26 09:04:53 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:04:54 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:04:55 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-04...
+2026-08-26 09:04:55 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:04:55 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:55 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-04: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:04:55 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:55 [INFO] [root]: Fecha 2026-08-04 procesada con éxito. Total registros: 1
+2026-08-26 09:04:55 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:55 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:04:55 [INFO] [webtitan.sync]:  Fecha: 2026-08-05 | Cliente ID: 18197
+2026-08-26 09:04:55 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:04:56 [INFO] [webtitan.sync]: Resumen general guardado: 1919325 solicitudes (1808958 permitidas, 110367 bloqueadas)
+2026-08-26 09:04:58 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:04:59 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:05:01 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-05...
+2026-08-26 09:05:02 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:05:02 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:02 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-05: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:05:02 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:02 [INFO] [root]: Fecha 2026-08-05 procesada con éxito. Total registros: 1
+2026-08-26 09:05:02 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:02 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:05:02 [INFO] [webtitan.sync]:  Fecha: 2026-08-06 | Cliente ID: 18197
+2026-08-26 09:05:02 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:03 [INFO] [webtitan.sync]: Resumen general guardado: 1740816 solicitudes (1646629 permitidas, 94187 bloqueadas)
+2026-08-26 09:05:05 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:05:06 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:05:08 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-06...
+2026-08-26 09:05:08 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:05:08 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:08 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-06: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:05:08 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:08 [INFO] [root]: Fecha 2026-08-06 procesada con éxito. Total registros: 1
+2026-08-26 09:05:08 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:08 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:05:08 [INFO] [webtitan.sync]:  Fecha: 2026-08-07 | Cliente ID: 18197
+2026-08-26 09:05:08 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:09 [INFO] [webtitan.sync]: Resumen general guardado: 1514793 solicitudes (1429237 permitidas, 85556 bloqueadas)
+2026-08-26 09:05:11 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:05:14 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:05:15 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-07...
+2026-08-26 09:05:16 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:05:16 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:16 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-07: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:05:16 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:16 [INFO] [root]: Fecha 2026-08-07 procesada con éxito. Total registros: 1
+2026-08-26 09:05:16 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:16 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:05:16 [INFO] [webtitan.sync]:  Fecha: 2026-08-08 | Cliente ID: 18197
+2026-08-26 09:05:16 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:17 [INFO] [webtitan.sync]: Resumen general guardado: 1617590 solicitudes (1531246 permitidas, 86344 bloqueadas)
+2026-08-26 09:05:18 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:05:19 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:05:20 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-08...
+2026-08-26 09:05:21 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:05:21 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:21 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-08: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:05:21 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:21 [INFO] [root]: Fecha 2026-08-08 procesada con éxito. Total registros: 1
+2026-08-26 09:05:21 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:21 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:05:21 [INFO] [webtitan.sync]:  Fecha: 2026-08-09 | Cliente ID: 18197
+2026-08-26 09:05:21 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:21 [INFO] [webtitan.sync]: Resumen general guardado: 1523781 solicitudes (1441630 permitidas, 82151 bloqueadas)
+2026-08-26 09:05:23 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:05:24 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:05:25 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-09...
+2026-08-26 09:05:25 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:05:25 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:25 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-09: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:05:25 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:25 [INFO] [root]: Fecha 2026-08-09 procesada con éxito. Total registros: 1
+2026-08-26 09:05:25 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:25 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:05:25 [INFO] [webtitan.sync]:  Fecha: 2026-08-10 | Cliente ID: 18197
+2026-08-26 09:05:25 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:26 [INFO] [webtitan.sync]: Resumen general guardado: 1781150 solicitudes (1683794 permitidas, 97356 bloqueadas)
+2026-08-26 09:05:27 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:05:29 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:05:29 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-10...
+2026-08-26 09:05:30 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:05:30 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:30 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-10: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:05:30 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:30 [INFO] [root]: Fecha 2026-08-10 procesada con éxito. Total registros: 1
+2026-08-26 09:05:30 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:30 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:05:30 [INFO] [webtitan.sync]:  Fecha: 2026-08-11 | Cliente ID: 18197
+2026-08-26 09:05:30 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:30 [INFO] [webtitan.sync]: Resumen general guardado: 1755781 solicitudes (1649817 permitidas, 105964 bloqueadas)
+2026-08-26 09:05:32 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:05:33 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:05:34 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-11...
+2026-08-26 09:05:34 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:05:34 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:34 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-11: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:05:34 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:34 [INFO] [root]: Fecha 2026-08-11 procesada con éxito. Total registros: 1
+2026-08-26 09:05:34 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:34 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:05:34 [INFO] [webtitan.sync]:  Fecha: 2026-08-12 | Cliente ID: 18197
+2026-08-26 09:05:34 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:35 [INFO] [webtitan.sync]: Resumen general guardado: 1846612 solicitudes (1739574 permitidas, 107038 bloqueadas)
+2026-08-26 09:05:36 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:05:37 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:05:38 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-12...
+2026-08-26 09:05:39 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:05:39 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:39 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-12: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:05:39 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:39 [INFO] [root]: Fecha 2026-08-12 procesada con éxito. Total registros: 1
+2026-08-26 09:05:39 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:39 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:05:39 [INFO] [webtitan.sync]:  Fecha: 2026-08-13 | Cliente ID: 18197
+2026-08-26 09:05:39 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:39 [INFO] [webtitan.sync]: Resumen general guardado: 1820255 solicitudes (1707774 permitidas, 112481 bloqueadas)
+2026-08-26 09:05:40 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:05:42 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:05:42 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-13...
+2026-08-26 09:05:43 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:05:43 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:43 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-13: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:05:43 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:43 [INFO] [root]: Fecha 2026-08-13 procesada con éxito. Total registros: 1
+2026-08-26 09:05:43 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:43 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:05:43 [INFO] [webtitan.sync]:  Fecha: 2026-08-14 | Cliente ID: 18197
+2026-08-26 09:05:43 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:43 [INFO] [webtitan.sync]: Resumen general guardado: 1900299 solicitudes (1797200 permitidas, 103099 bloqueadas)
+2026-08-26 09:05:45 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:05:46 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:05:46 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-14...
+2026-08-26 09:05:47 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:05:47 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:47 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-14: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:05:47 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:47 [INFO] [root]: Fecha 2026-08-14 procesada con éxito. Total registros: 1
+2026-08-26 09:05:47 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:47 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:05:47 [INFO] [webtitan.sync]:  Fecha: 2026-08-15 | Cliente ID: 18197
+2026-08-26 09:05:47 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:48 [INFO] [webtitan.sync]: Resumen general guardado: 1764402 solicitudes (1666313 permitidas, 98089 bloqueadas)
+2026-08-26 09:05:49 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:05:51 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:05:52 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-15...
+2026-08-26 09:05:53 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:05:53 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:53 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-15: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:05:53 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:53 [INFO] [root]: Fecha 2026-08-15 procesada con éxito. Total registros: 1
+2026-08-26 09:05:53 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:53 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:05:53 [INFO] [webtitan.sync]:  Fecha: 2026-08-16 | Cliente ID: 18197
+2026-08-26 09:05:53 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:05:53 [INFO] [webtitan.sync]: Resumen general guardado: 1431630 solicitudes (1355974 permitidas, 75656 bloqueadas)
+2026-08-26 09:05:56 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:05:58 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:06:00 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-16...
+2026-08-26 09:06:00 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:06:00 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:06:00 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-16: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:06:00 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:06:00 [INFO] [root]: Fecha 2026-08-16 procesada con éxito. Total registros: 1
+2026-08-26 09:06:00 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:06:00 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:06:00 [INFO] [webtitan.sync]:  Fecha: 2026-08-17 | Cliente ID: 18197
+2026-08-26 09:06:00 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:06:01 [INFO] [webtitan.sync]: Resumen general guardado: 1295477 solicitudes (1220005 permitidas, 75472 bloqueadas)
+2026-08-26 09:06:02 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:06:03 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:06:04 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-17...
+2026-08-26 09:06:05 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:06:05 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:06:05 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-17: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:06:05 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:06:05 [INFO] [root]: Fecha 2026-08-17 procesada con éxito. Total registros: 1
+2026-08-26 09:06:05 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:06:05 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 09:06:05 [INFO] [webtitan.sync]:  Fecha: 2026-08-18 | Cliente ID: 18197
+2026-08-26 09:06:05 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:06:05 [INFO] [webtitan.sync]: Resumen general guardado: 2018487 solicitudes (1907913 permitidas, 110574 bloqueadas)
+2026-08-26 09:06:07 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 09:06:08 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 09:06:08 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-18...
+2026-08-26 09:06:10 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 09:06:10 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:06:10 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-18: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 09:06:10 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 09:06:10 [INFO] [root]: Fecha 2026-08-18 procesada con éxito. Total registros: 1
+2026-08-26 09:06:10 [INFO] [root]: Proceso ETL completado. Registros totales procesados: 49
+2026-08-26 15:04:05 [INFO] [root]: Fechas a procesar (18): ['2026-08-01', '2026-08-02', '2026-08-03', '2026-08-04', '2026-08-05', '2026-08-06', '2026-08-07', '2026-08-08', '2026-08-09', '2026-08-10', '2026-08-11', '2026-08-12', '2026-08-13', '2026-08-14', '2026-08-15', '2026-08-16', '2026-08-17', '2026-08-18']
+2026-08-26 15:04:05 [INFO] [webtitan.auth]: Access token expirado o por expirar; renovando con refresh_token...
+2026-08-26 15:04:06 [WARNING] [webtitan.auth]: Fallo al renovar token (HTTP 401): {"code":401,"error":"Unauthorized."}
+2026-08-26 15:04:06 [WARNING] [webtitan.auth]: Refresh token caducado o inválido; re-autenticando...
+2026-08-26 15:04:06 [INFO] [webtitan.auth]: Autenticando con usuario/contraseña vía PKCE...
+2026-08-26 15:04:08 [INFO] [webtitan.auth]: Tokens actualizados y guardados en C:\Gob\NYO\Webtitan\webtitan_tokens.json
+2026-08-26 15:04:08 [INFO] [webtitan.auth]: Tokens guardados exitosamente para futuras ejecuciones.
+2026-08-26 15:04:08 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:08 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 15:04:08 [INFO] [webtitan.sync]:  Fecha: 2026-08-01 | Cliente ID: 18197
+2026-08-26 15:04:08 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:10 [INFO] [webtitan.sync]: Resumen general guardado: 1721211 solicitudes (1623651 permitidas, 97560 bloqueadas)
+2026-08-26 15:04:12 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 15:04:13 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 15:04:13 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-01...
+2026-08-26 15:04:16 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 15:04:16 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:16 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-01: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 15:04:16 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:16 [INFO] [root]: Fecha 2026-08-01 procesada con éxito. Total registros: 1
+2026-08-26 15:04:16 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:16 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 15:04:16 [INFO] [webtitan.sync]:  Fecha: 2026-08-02 | Cliente ID: 18197
+2026-08-26 15:04:16 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:17 [INFO] [webtitan.sync]: Resumen general guardado: 1504020 solicitudes (1426424 permitidas, 77596 bloqueadas)
+2026-08-26 15:04:18 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 15:04:19 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 15:04:20 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-02...
+2026-08-26 15:04:21 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 15:04:21 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:21 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-02: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 15:04:21 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:21 [INFO] [root]: Fecha 2026-08-02 procesada con éxito. Total registros: 1
+2026-08-26 15:04:21 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:21 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 15:04:21 [INFO] [webtitan.sync]:  Fecha: 2026-08-03 | Cliente ID: 18197
+2026-08-26 15:04:21 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:23 [INFO] [webtitan.sync]: Resumen general guardado: 1834089 solicitudes (1724513 permitidas, 109576 bloqueadas)
+2026-08-26 15:04:25 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 15:04:27 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 15:04:28 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-03...
+2026-08-26 15:04:28 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 15:04:28 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:28 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-03: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 15:04:28 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:28 [INFO] [root]: Fecha 2026-08-03 procesada con éxito. Total registros: 1
+2026-08-26 15:04:28 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:28 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 15:04:28 [INFO] [webtitan.sync]:  Fecha: 2026-08-04 | Cliente ID: 18197
+2026-08-26 15:04:28 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:29 [INFO] [webtitan.sync]: Resumen general guardado: 2022701 solicitudes (1899214 permitidas, 123487 bloqueadas)
+2026-08-26 15:04:30 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 15:04:31 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 15:04:32 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-04...
+2026-08-26 15:04:33 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 15:04:33 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:33 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-04: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 15:04:33 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:33 [INFO] [root]: Fecha 2026-08-04 procesada con éxito. Total registros: 1
+2026-08-26 15:04:33 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:33 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 15:04:33 [INFO] [webtitan.sync]:  Fecha: 2026-08-05 | Cliente ID: 18197
+2026-08-26 15:04:33 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:33 [INFO] [webtitan.sync]: Resumen general guardado: 1919325 solicitudes (1808958 permitidas, 110367 bloqueadas)
+2026-08-26 15:04:35 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 15:04:36 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 15:04:37 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-05...
+2026-08-26 15:04:37 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 15:04:37 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:37 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-05: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 15:04:37 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:37 [INFO] [root]: Fecha 2026-08-05 procesada con éxito. Total registros: 1
+2026-08-26 15:04:37 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:37 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 15:04:37 [INFO] [webtitan.sync]:  Fecha: 2026-08-06 | Cliente ID: 18197
+2026-08-26 15:04:37 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:38 [INFO] [webtitan.sync]: Resumen general guardado: 1740816 solicitudes (1646629 permitidas, 94187 bloqueadas)
+2026-08-26 15:04:39 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 15:04:40 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 15:04:41 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-06...
+2026-08-26 15:04:41 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 15:04:41 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:41 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-06: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 15:04:41 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:41 [INFO] [root]: Fecha 2026-08-06 procesada con éxito. Total registros: 1
+2026-08-26 15:04:41 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:41 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 15:04:41 [INFO] [webtitan.sync]:  Fecha: 2026-08-07 | Cliente ID: 18197
+2026-08-26 15:04:41 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:42 [INFO] [webtitan.sync]: Resumen general guardado: 1514793 solicitudes (1429237 permitidas, 85556 bloqueadas)
+2026-08-26 15:04:43 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 15:04:44 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 15:04:45 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-07...
+2026-08-26 15:04:45 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 15:04:45 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:45 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-07: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 15:04:45 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:45 [INFO] [root]: Fecha 2026-08-07 procesada con éxito. Total registros: 1
+2026-08-26 15:04:45 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:45 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 15:04:45 [INFO] [webtitan.sync]:  Fecha: 2026-08-08 | Cliente ID: 18197
+2026-08-26 15:04:45 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:46 [INFO] [webtitan.sync]: Resumen general guardado: 1617590 solicitudes (1531246 permitidas, 86344 bloqueadas)
+2026-08-26 15:04:47 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 15:04:48 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 15:04:49 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-08...
+2026-08-26 15:04:50 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 15:04:50 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:50 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-08: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 15:04:50 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:50 [INFO] [root]: Fecha 2026-08-08 procesada con éxito. Total registros: 1
+2026-08-26 15:04:50 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:50 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 15:04:50 [INFO] [webtitan.sync]:  Fecha: 2026-08-09 | Cliente ID: 18197
+2026-08-26 15:04:50 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:50 [INFO] [webtitan.sync]: Resumen general guardado: 1523781 solicitudes (1441630 permitidas, 82151 bloqueadas)
+2026-08-26 15:04:52 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 15:04:53 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 15:04:53 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-09...
+2026-08-26 15:04:54 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 15:04:54 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:54 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-09: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 15:04:54 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:54 [INFO] [root]: Fecha 2026-08-09 procesada con éxito. Total registros: 1
+2026-08-26 15:04:54 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:54 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 15:04:54 [INFO] [webtitan.sync]:  Fecha: 2026-08-10 | Cliente ID: 18197
+2026-08-26 15:04:54 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:55 [INFO] [webtitan.sync]: Resumen general guardado: 1781150 solicitudes (1683794 permitidas, 97356 bloqueadas)
+2026-08-26 15:04:56 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 15:04:57 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 15:04:58 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-10...
+2026-08-26 15:04:59 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 15:04:59 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:59 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-10: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 15:04:59 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:59 [INFO] [root]: Fecha 2026-08-10 procesada con éxito. Total registros: 1
+2026-08-26 15:04:59 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:04:59 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 15:04:59 [INFO] [webtitan.sync]:  Fecha: 2026-08-11 | Cliente ID: 18197
+2026-08-26 15:04:59 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:05:02 [INFO] [webtitan.sync]: Resumen general guardado: 1755781 solicitudes (1649817 permitidas, 105964 bloqueadas)
+2026-08-26 15:05:04 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 15:05:05 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 15:05:06 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-11...
+2026-08-26 15:05:06 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 15:05:06 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:05:06 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-11: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 15:05:06 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:05:06 [INFO] [root]: Fecha 2026-08-11 procesada con éxito. Total registros: 1
+2026-08-26 15:05:06 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:05:06 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 15:05:06 [INFO] [webtitan.sync]:  Fecha: 2026-08-12 | Cliente ID: 18197
+2026-08-26 15:05:06 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:05:08 [INFO] [webtitan.sync]: Resumen general guardado: 1846612 solicitudes (1739574 permitidas, 107038 bloqueadas)
+2026-08-26 15:05:10 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 15:05:11 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 15:05:12 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-12...
+2026-08-26 15:05:12 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 15:05:12 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:05:12 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-12: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 15:05:12 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:05:12 [INFO] [root]: Fecha 2026-08-12 procesada con éxito. Total registros: 1
+2026-08-26 15:05:12 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:05:12 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 15:05:12 [INFO] [webtitan.sync]:  Fecha: 2026-08-13 | Cliente ID: 18197
+2026-08-26 15:05:12 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:05:14 [INFO] [webtitan.sync]: Resumen general guardado: 1820255 solicitudes (1707774 permitidas, 112481 bloqueadas)
+2026-08-26 15:05:16 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 15:05:17 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 15:05:18 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-13...
+2026-08-26 15:05:19 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 15:05:19 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:05:19 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-13: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 15:05:19 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:05:19 [INFO] [root]: Fecha 2026-08-13 procesada con éxito. Total registros: 1
+2026-08-26 15:05:19 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:05:19 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 15:05:19 [INFO] [webtitan.sync]:  Fecha: 2026-08-14 | Cliente ID: 18197
+2026-08-26 15:05:19 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:05:19 [INFO] [webtitan.sync]: Resumen general guardado: 1900299 solicitudes (1797200 permitidas, 103099 bloqueadas)
+2026-08-26 15:05:21 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 15:05:22 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 15:05:23 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-14...
+2026-08-26 15:05:23 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 15:05:23 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:05:23 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-14: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 15:05:23 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:05:23 [INFO] [root]: Fecha 2026-08-14 procesada con éxito. Total registros: 1
+2026-08-26 15:05:23 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:05:23 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 15:05:23 [INFO] [webtitan.sync]:  Fecha: 2026-08-15 | Cliente ID: 18197
+2026-08-26 15:05:23 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:05:24 [INFO] [webtitan.sync]: Resumen general guardado: 1764402 solicitudes (1666313 permitidas, 98089 bloqueadas)
+2026-08-26 15:05:25 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 15:05:26 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 15:05:27 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-15...
+2026-08-26 15:05:27 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 15:05:27 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:05:27 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-15: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 15:05:27 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:05:27 [INFO] [root]: Fecha 2026-08-15 procesada con éxito. Total registros: 1
+2026-08-26 15:05:27 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:05:27 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 15:05:27 [INFO] [webtitan.sync]:  Fecha: 2026-08-16 | Cliente ID: 18197
+2026-08-26 15:05:27 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:05:28 [INFO] [webtitan.sync]: Resumen general guardado: 1431630 solicitudes (1355974 permitidas, 75656 bloqueadas)
+2026-08-26 15:05:30 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 15:05:31 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 15:05:32 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-16...
+2026-08-26 15:05:32 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 15:05:32 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:05:32 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-16: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 15:05:32 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:05:32 [INFO] [root]: Fecha 2026-08-16 procesada con éxito. Total registros: 1
+2026-08-26 15:05:32 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:05:32 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 15:05:32 [INFO] [webtitan.sync]:  Fecha: 2026-08-17 | Cliente ID: 18197
+2026-08-26 15:05:32 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:05:33 [INFO] [webtitan.sync]: Resumen general guardado: 1295477 solicitudes (1220005 permitidas, 75472 bloqueadas)
+2026-08-26 15:05:34 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 15:05:36 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 15:05:36 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-17...
+2026-08-26 15:05:37 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 15:05:37 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:05:37 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-17: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 15:05:37 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:05:37 [INFO] [root]: Fecha 2026-08-17 procesada con éxito. Total registros: 1
+2026-08-26 15:05:37 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:05:37 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 15:05:37 [INFO] [webtitan.sync]:  Fecha: 2026-08-18 | Cliente ID: 18197
+2026-08-26 15:05:37 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:05:37 [INFO] [webtitan.sync]: Resumen general guardado: 2018487 solicitudes (1907913 permitidas, 110574 bloqueadas)
+2026-08-26 15:05:39 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 15:05:40 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 15:05:41 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-18...
+2026-08-26 15:05:42 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 15:05:42 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:05:42 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-18: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 15:05:42 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:05:42 [INFO] [root]: Fecha 2026-08-18 procesada con éxito. Total registros: 1
+2026-08-26 15:05:42 [INFO] [root]: Proceso ETL completado. Registros totales procesados: 18
+2026-08-26 15:06:31 [INFO] [root]: Fechas a procesar (4): ['2026-08-19', '2026-08-20', '2026-08-21', '2026-08-22']
+2026-08-26 15:06:31 [INFO] [webtitan.auth]: Access token vigente en archivo de tokens.
+2026-08-26 15:06:31 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:06:31 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 15:06:31 [INFO] [webtitan.sync]:  Fecha: 2026-08-19 | Cliente ID: 18197
+2026-08-26 15:06:31 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:06:32 [INFO] [webtitan.sync]: Resumen general guardado: 2069365 solicitudes (1961477 permitidas, 107888 bloqueadas)
+2026-08-26 15:06:34 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 72 registros.
+2026-08-26 15:06:49 [WARNING] [webtitan.sync]: Dominios allowed no disponibles: GET /users/18197/stats/domains/allowed -> HTTP 503: {"code":503,"error":"An error has occurred!"}
+2026-08-26 15:07:05 [WARNING] [webtitan.sync]: Dominios blocked no disponibles: GET /users/18197/stats/domains/blocked -> HTTP 503: {"code":503,"error":"An error has occurred!"}
+2026-08-26 15:07:21 [WARNING] [webtitan.sync]: Dominios bypassed no disponibles: GET /users/18197/stats/domains/bypassed -> HTTP 503: {"code":503,"error":"An error has occurred!"}
+2026-08-26 15:07:21 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 15:07:23 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-19...
+2026-08-26 15:08:00 [INFO] [webtitan.sync]: Progreso historial 2026-08-19: 10000 / 2069365 registros procesados.
+2026-08-26 15:08:30 [INFO] [webtitan.sync]: Progreso historial 2026-08-19: 20000 / 2069365 registros procesados.
+2026-08-26 15:09:02 [INFO] [webtitan.sync]: Progreso historial 2026-08-19: 30000 / 2069365 registros procesados.
+2026-08-26 15:09:34 [INFO] [webtitan.sync]: Progreso historial 2026-08-19: 40000 / 2069365 registros procesados.
+2026-08-26 15:10:06 [INFO] [webtitan.sync]: Progreso historial 2026-08-19: 50000 / 2069365 registros procesados.
+2026-08-26 15:10:40 [INFO] [webtitan.sync]: Progreso historial 2026-08-19: 60000 / 2069365 registros procesados.
+2026-08-26 15:11:16 [INFO] [webtitan.sync]: Progreso historial 2026-08-19: 70000 / 2069365 registros procesados.
+2026-08-26 15:11:53 [INFO] [webtitan.sync]: Progreso historial 2026-08-19: 80000 / 2069365 registros procesados.
+2026-08-26 15:12:30 [INFO] [webtitan.sync]: Progreso historial 2026-08-19: 90000 / 2069365 registros procesados.
+2026-08-26 15:13:14 [INFO] [webtitan.sync]: Progreso historial 2026-08-19: 100000 / 2069365 registros procesados.
+2026-08-26 15:13:56 [INFO] [webtitan.sync]: Progreso historial 2026-08-19: 110000 / 2069365 registros procesados.
+2026-08-26 15:14:41 [INFO] [webtitan.sync]: Progreso historial 2026-08-19: 120000 / 2069365 registros procesados.
+2026-08-26 15:15:25 [INFO] [webtitan.sync]: Progreso historial 2026-08-19: 130000 / 2069365 registros procesados.
+2026-08-26 15:16:10 [INFO] [webtitan.sync]: Progreso historial 2026-08-19: 140000 / 2069365 registros procesados.
+2026-08-26 15:16:53 [INFO] [webtitan.sync]: Progreso historial 2026-08-19: 150000 / 2069365 registros procesados.
+2026-08-26 15:16:53 [INFO] [webtitan.sync]: Historial completado: 150000 registros guardados en PostgreSQL.
+2026-08-26 15:16:53 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:16:53 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-19: {'resumen': 1, 'sedes': 0, 'categorias': 72, 'dominios': 0, 'usuarios': 0, 'historial': 150000}
+2026-08-26 15:16:53 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:16:53 [INFO] [root]: Fecha 2026-08-19 procesada con éxito. Total registros: 150073
+2026-08-26 15:16:53 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:16:53 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 15:16:53 [INFO] [webtitan.sync]:  Fecha: 2026-08-20 | Cliente ID: 18197
+2026-08-26 15:16:53 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:16:54 [INFO] [webtitan.sync]: Resumen general guardado: 2013208 solicitudes (1900409 permitidas, 112799 bloqueadas)
+2026-08-26 15:16:55 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 71 registros.
+2026-08-26 15:17:11 [WARNING] [webtitan.sync]: Dominios allowed no disponibles: GET /users/18197/stats/domains/allowed -> HTTP 503: {"code":503,"error":"An error has occurred!"}
+2026-08-26 15:17:28 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 2000 registros.
+2026-08-26 15:17:29 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-20...
+2026-08-26 15:18:01 [INFO] [webtitan.sync]: Progreso historial 2026-08-20: 10000 / 2013208 registros procesados.
+2026-08-26 15:18:30 [INFO] [webtitan.sync]: Progreso historial 2026-08-20: 20000 / 2013208 registros procesados.
+2026-08-26 15:19:00 [INFO] [webtitan.sync]: Progreso historial 2026-08-20: 30000 / 2013208 registros procesados.
+2026-08-26 15:19:33 [INFO] [webtitan.sync]: Progreso historial 2026-08-20: 40000 / 2013208 registros procesados.
+2026-08-26 15:20:10 [INFO] [webtitan.sync]: Progreso historial 2026-08-20: 50000 / 2013208 registros procesados.
+2026-08-26 15:20:45 [INFO] [webtitan.sync]: Progreso historial 2026-08-20: 60000 / 2013208 registros procesados.
+2026-08-26 15:21:25 [INFO] [webtitan.sync]: Progreso historial 2026-08-20: 70000 / 2013208 registros procesados.
+2026-08-26 15:22:02 [INFO] [webtitan.sync]: Progreso historial 2026-08-20: 80000 / 2013208 registros procesados.
+2026-08-26 15:22:43 [INFO] [webtitan.sync]: Progreso historial 2026-08-20: 90000 / 2013208 registros procesados.
+2026-08-26 15:23:22 [INFO] [webtitan.sync]: Progreso historial 2026-08-20: 100000 / 2013208 registros procesados.
+2026-08-26 15:24:02 [INFO] [webtitan.sync]: Progreso historial 2026-08-20: 110000 / 2013208 registros procesados.
+2026-08-26 15:24:47 [INFO] [webtitan.sync]: Progreso historial 2026-08-20: 120000 / 2013208 registros procesados.
+2026-08-26 15:25:31 [INFO] [webtitan.sync]: Progreso historial 2026-08-20: 130000 / 2013208 registros procesados.
+2026-08-26 15:26:20 [INFO] [webtitan.sync]: Progreso historial 2026-08-20: 140000 / 2013208 registros procesados.
+2026-08-26 15:27:39 [INFO] [webtitan.sync]: Progreso historial 2026-08-20: 150000 / 2013208 registros procesados.
+2026-08-26 15:27:40 [INFO] [webtitan.sync]: Historial completado: 150000 registros guardados en PostgreSQL.
+2026-08-26 15:27:40 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:27:40 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-20: {'resumen': 1, 'sedes': 0, 'categorias': 71, 'dominios': 2000, 'usuarios': 0, 'historial': 150000}
+2026-08-26 15:27:40 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:27:40 [INFO] [root]: Fecha 2026-08-20 procesada con éxito. Total registros: 152072
+2026-08-26 15:27:40 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:27:40 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 15:27:40 [INFO] [webtitan.sync]:  Fecha: 2026-08-21 | Cliente ID: 18197
+2026-08-26 15:27:40 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:27:48 [INFO] [webtitan.sync]: Resumen general guardado: 1919554 solicitudes (1814547 permitidas, 105007 bloqueadas)
+2026-08-26 15:27:55 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 70 registros.
+2026-08-26 15:28:11 [WARNING] [webtitan.sync]: Dominios allowed no disponibles: GET /users/18197/stats/domains/allowed -> HTTP 503: {"code":503,"error":"An error has occurred!"}
+2026-08-26 15:28:23 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 2000 registros.
+2026-08-26 15:28:26 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-21...
+2026-08-26 15:30:04 [INFO] [webtitan.sync]: Progreso historial 2026-08-21: 10000 / 1919554 registros procesados.
+2026-08-26 15:31:08 [INFO] [webtitan.sync]: Progreso historial 2026-08-21: 20000 / 1919554 registros procesados.
+2026-08-26 15:32:10 [INFO] [webtitan.sync]: Progreso historial 2026-08-21: 30000 / 1919554 registros procesados.
+2026-08-26 15:33:18 [INFO] [webtitan.sync]: Progreso historial 2026-08-21: 40000 / 1919554 registros procesados.
+2026-08-26 15:35:14 [INFO] [webtitan.sync]: Progreso historial 2026-08-21: 50000 / 1919554 registros procesados.
+2026-08-26 15:37:12 [INFO] [webtitan.sync]: Progreso historial 2026-08-21: 60000 / 1919554 registros procesados.
+2026-08-26 15:38:38 [INFO] [webtitan.sync]: Progreso historial 2026-08-21: 70000 / 1919554 registros procesados.
+2026-08-26 15:39:43 [INFO] [webtitan.sync]: Progreso historial 2026-08-21: 80000 / 1919554 registros procesados.
+2026-08-26 15:40:50 [INFO] [webtitan.sync]: Progreso historial 2026-08-21: 90000 / 1919554 registros procesados.
+2026-08-26 15:41:59 [INFO] [webtitan.sync]: Progreso historial 2026-08-21: 100000 / 1919554 registros procesados.
+2026-08-26 15:43:07 [INFO] [webtitan.sync]: Progreso historial 2026-08-21: 110000 / 1919554 registros procesados.
+2026-08-26 15:44:23 [INFO] [webtitan.sync]: Progreso historial 2026-08-21: 120000 / 1919554 registros procesados.
+2026-08-26 15:45:34 [INFO] [webtitan.sync]: Progreso historial 2026-08-21: 130000 / 1919554 registros procesados.
+2026-08-26 15:46:50 [INFO] [webtitan.sync]: Progreso historial 2026-08-21: 140000 / 1919554 registros procesados.
+2026-08-26 15:48:13 [INFO] [webtitan.sync]: Progreso historial 2026-08-21: 150000 / 1919554 registros procesados.
+2026-08-26 15:48:14 [INFO] [webtitan.sync]: Historial completado: 150000 registros guardados en PostgreSQL.
+2026-08-26 15:48:14 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:48:14 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-21: {'resumen': 1, 'sedes': 0, 'categorias': 70, 'dominios': 2000, 'usuarios': 0, 'historial': 150000}
+2026-08-26 15:48:14 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:48:14 [INFO] [root]: Fecha 2026-08-21 procesada con éxito. Total registros: 152071
+2026-08-26 15:48:14 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:48:14 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 15:48:15 [INFO] [webtitan.sync]:  Fecha: 2026-08-22 | Cliente ID: 18197
+2026-08-26 15:48:15 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:48:23 [INFO] [webtitan.sync]: Resumen general guardado: 1722028 solicitudes (1624092 permitidas, 97936 bloqueadas)
+2026-08-26 15:48:29 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 69 registros.
+2026-08-26 15:48:53 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 3000 registros.
+2026-08-26 15:48:55 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-22...
+2026-08-26 15:50:15 [INFO] [webtitan.sync]: Progreso historial 2026-08-22: 10000 / 1722028 registros procesados.
+2026-08-26 15:51:13 [INFO] [webtitan.sync]: Progreso historial 2026-08-22: 20000 / 1722028 registros procesados.
+2026-08-26 15:52:12 [INFO] [webtitan.sync]: Progreso historial 2026-08-22: 30000 / 1722028 registros procesados.
+2026-08-26 15:53:15 [INFO] [webtitan.sync]: Progreso historial 2026-08-22: 40000 / 1722028 registros procesados.
+2026-08-26 15:54:12 [INFO] [webtitan.sync]: Progreso historial 2026-08-22: 50000 / 1722028 registros procesados.
+2026-08-26 15:55:13 [INFO] [webtitan.sync]: Progreso historial 2026-08-22: 60000 / 1722028 registros procesados.
+2026-08-26 15:56:14 [INFO] [webtitan.sync]: Progreso historial 2026-08-22: 70000 / 1722028 registros procesados.
+2026-08-26 15:57:16 [INFO] [webtitan.sync]: Progreso historial 2026-08-22: 80000 / 1722028 registros procesados.
+2026-08-26 15:58:20 [INFO] [webtitan.sync]: Progreso historial 2026-08-22: 90000 / 1722028 registros procesados.
+2026-08-26 15:59:17 [INFO] [webtitan.sync]: Progreso historial 2026-08-22: 100000 / 1722028 registros procesados.
+2026-08-26 15:59:34 [ERROR] [webtitan.sync]: Error sincronizando historial detallado: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+Traceback (most recent call last):
+  File "C:\Gob\NYO\Webtitan\.venv\Lib\site-packages\urllib3\connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "C:\Gob\NYO\Webtitan\.venv\Lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "C:\Gob\NYO\Webtitan\.venv\Lib\site-packages\urllib3\connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+  File "C:\Users\Infraestructurati\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 1459, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\Infraestructurati\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 336, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Infraestructurati\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 305, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+                             " response")
+http.client.RemoteDisconnected: Remote end closed connection without response
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Gob\NYO\Webtitan\.venv\Lib\site-packages\requests\adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "C:\Gob\NYO\Webtitan\.venv\Lib\site-packages\urllib3\connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "C:\Gob\NYO\Webtitan\.venv\Lib\site-packages\urllib3\util\retry.py", line 498, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Gob\NYO\Webtitan\.venv\Lib\site-packages\urllib3\util\util.py", line 38, in reraise
+    raise value.with_traceback(tb)
+  File "C:\Gob\NYO\Webtitan\.venv\Lib\site-packages\urllib3\connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "C:\Gob\NYO\Webtitan\.venv\Lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "C:\Gob\NYO\Webtitan\.venv\Lib\site-packages\urllib3\connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+  File "C:\Users\Infraestructurati\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 1459, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\Infraestructurati\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 336, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Infraestructurati\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 305, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+                             " response")
+urllib3.exceptions.ProtocolError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Gob\NYO\Webtitan\src\sync_service.py", line 174, in sync_date
+    page_res = self.client.get_history_page(
+        date_str=date_str,
+    ...<3 lines>...
+        limit=limit,
+    )
+  File "C:\Gob\NYO\Webtitan\src\api_client.py", line 275, in get_history_page
+    return self.api_get(path, params={"offset": offset, "limit": limit, "order_dir": "asc"})
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Gob\NYO\Webtitan\src\api_client.py", line 150, in api_get
+    r = self.session.get(
+        url,
+    ...<2 lines>...
+        timeout=120,
+    )
+  File "C:\Gob\NYO\Webtitan\.venv\Lib\site-packages\requests\sessions.py", line 671, in get
+    return self.request("GET", url, params=params, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Gob\NYO\Webtitan\.venv\Lib\site-packages\requests\sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Gob\NYO\Webtitan\.venv\Lib\site-packages\requests\sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Gob\NYO\Webtitan\.venv\Lib\site-packages\requests\adapters.py", line 711, in send
+    raise ConnectionError(err, request=request)
+requests.exceptions.ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-08-26 15:59:35 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:59:35 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-22: {'resumen': 1, 'sedes': 0, 'categorias': 69, 'dominios': 3000, 'usuarios': 0, 'historial': 0}
+2026-08-26 15:59:35 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 15:59:35 [INFO] [root]: Fecha 2026-08-22 procesada con éxito. Total registros: 3070
+2026-08-26 15:59:35 [INFO] [root]: Proceso ETL completado. Registros totales procesados: 457286
+2026-08-26 16:03:56 [INFO] [root]: Fechas a procesar (4): ['2026-08-19', '2026-08-20', '2026-08-21', '2026-08-22']
+2026-08-26 16:03:56 [INFO] [webtitan.auth]: Access token vigente en archivo de tokens.
+2026-08-26 16:03:56 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 16:03:56 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 16:03:56 [INFO] [webtitan.sync]:  Fecha: 2026-08-19 | Cliente ID: 18197
+2026-08-26 16:03:56 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 16:03:58 [INFO] [webtitan.sync]: Resumen general guardado: 2069365 solicitudes (1961477 permitidas, 107888 bloqueadas)
+2026-08-26 16:04:00 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 72 registros.
+2026-08-26 16:04:15 [WARNING] [webtitan.sync]: Dominios allowed no disponibles: GET /users/18197/stats/domains/allowed -> HTTP 503: {"code":503,"error":"An error has occurred!"}
+2026-08-26 16:04:31 [WARNING] [webtitan.sync]: Dominios blocked no disponibles: GET /users/18197/stats/domains/blocked -> HTTP 503: {"code":503,"error":"An error has occurred!"}
+2026-08-26 16:04:35 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 1000 registros.
+2026-08-26 16:04:36 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-19...
+2026-08-26 16:05:05 [INFO] [webtitan.sync]: Progreso historial 2026-08-19: 10000 / 2069365 registros procesados.
+2026-08-26 16:05:41 [INFO] [webtitan.sync]: Progreso historial 2026-08-19: 20000 / 2069365 registros procesados.
+2026-08-26 16:06:25 [INFO] [webtitan.sync]: Progreso historial 2026-08-19: 30000 / 2069365 registros procesados.
+2026-08-26 16:07:01 [INFO] [webtitan.sync]: Progreso historial 2026-08-19: 40000 / 2069365 registros procesados.
+2026-08-26 16:07:33 [INFO] [webtitan.sync]: Progreso historial 2026-08-19: 50000 / 2069365 registros procesados.
+2026-08-26 16:08:05 [INFO] [webtitan.sync]: Progreso historial 2026-08-19: 60000 / 2069365 registros procesados.
+2026-08-26 16:08:42 [INFO] [webtitan.sync]: Progreso historial 2026-08-19: 70000 / 2069365 registros procesados.
+2026-08-26 16:09:17 [INFO] [webtitan.sync]: Progreso historial 2026-08-19: 80000 / 2069365 registros procesados.
+2026-08-26 16:09:59 [INFO] [webtitan.sync]: Progreso historial 2026-08-19: 90000 / 2069365 registros procesados.
+2026-08-26 16:10:39 [INFO] [webtitan.sync]: Progreso historial 2026-08-19: 100000 / 2069365 registros procesados.
+2026-08-26 16:11:21 [INFO] [webtitan.sync]: Progreso historial 2026-08-19: 110000 / 2069365 registros procesados.
+2026-08-26 16:12:02 [INFO] [webtitan.sync]: Progreso historial 2026-08-19: 120000 / 2069365 registros procesados.
+2026-08-26 16:12:45 [INFO] [webtitan.sync]: Progreso historial 2026-08-19: 130000 / 2069365 registros procesados.
+2026-08-26 16:13:29 [INFO] [webtitan.sync]: Progreso historial 2026-08-19: 140000 / 2069365 registros procesados.
+2026-08-26 16:14:15 [INFO] [webtitan.sync]: Progreso historial 2026-08-19: 150000 / 2069365 registros procesados.
+2026-08-26 16:14:15 [INFO] [webtitan.sync]: Historial completado: 150000 registros guardados en PostgreSQL.
+2026-08-26 16:14:15 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 16:14:15 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-19: {'resumen': 1, 'sedes': 0, 'categorias': 72, 'dominios': 1000, 'usuarios': 0, 'historial': 150000}
+2026-08-26 16:14:15 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 16:14:15 [INFO] [root]: Fecha 2026-08-19 procesada con éxito. Total registros: 151073
+2026-08-26 16:14:15 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 16:14:15 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 16:14:15 [INFO] [webtitan.sync]:  Fecha: 2026-08-20 | Cliente ID: 18197
+2026-08-26 16:14:15 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 16:14:16 [INFO] [webtitan.sync]: Resumen general guardado: 2013208 solicitudes (1900409 permitidas, 112799 bloqueadas)
+2026-08-26 16:14:20 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 71 registros.
+2026-08-26 16:14:36 [WARNING] [webtitan.sync]: Dominios allowed no disponibles: GET /users/18197/stats/domains/allowed -> HTTP 503: {"code":503,"error":"An error has occurred!"}
+2026-08-26 16:14:41 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 2000 registros.
+2026-08-26 16:14:42 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-20...
+2026-08-26 16:15:13 [INFO] [webtitan.sync]: Progreso historial 2026-08-20: 10000 / 2013208 registros procesados.
+2026-08-26 16:15:43 [INFO] [webtitan.sync]: Progreso historial 2026-08-20: 20000 / 2013208 registros procesados.
+2026-08-26 16:16:12 [INFO] [webtitan.sync]: Progreso historial 2026-08-20: 30000 / 2013208 registros procesados.
+2026-08-26 16:16:47 [INFO] [webtitan.sync]: Progreso historial 2026-08-20: 40000 / 2013208 registros procesados.
+2026-08-26 16:17:21 [INFO] [webtitan.sync]: Progreso historial 2026-08-20: 50000 / 2013208 registros procesados.
+2026-08-26 16:17:58 [INFO] [webtitan.sync]: Progreso historial 2026-08-20: 60000 / 2013208 registros procesados.
+2026-08-26 16:18:33 [INFO] [webtitan.sync]: Progreso historial 2026-08-20: 70000 / 2013208 registros procesados.
+2026-08-26 16:19:08 [INFO] [webtitan.sync]: Progreso historial 2026-08-20: 80000 / 2013208 registros procesados.
+2026-08-26 16:19:43 [INFO] [webtitan.sync]: Progreso historial 2026-08-20: 90000 / 2013208 registros procesados.
+2026-08-26 16:20:23 [INFO] [webtitan.sync]: Progreso historial 2026-08-20: 100000 / 2013208 registros procesados.
+2026-08-26 16:21:00 [INFO] [webtitan.sync]: Progreso historial 2026-08-20: 110000 / 2013208 registros procesados.
+2026-08-26 16:21:46 [INFO] [webtitan.sync]: Progreso historial 2026-08-20: 120000 / 2013208 registros procesados.
+2026-08-26 16:22:27 [INFO] [webtitan.sync]: Progreso historial 2026-08-20: 130000 / 2013208 registros procesados.
+2026-08-26 16:23:13 [INFO] [webtitan.sync]: Progreso historial 2026-08-20: 140000 / 2013208 registros procesados.
+2026-08-26 16:23:57 [INFO] [webtitan.sync]: Progreso historial 2026-08-20: 150000 / 2013208 registros procesados.
+2026-08-26 16:23:57 [INFO] [webtitan.sync]: Historial completado: 150000 registros guardados en PostgreSQL.
+2026-08-26 16:23:57 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 16:23:57 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-20: {'resumen': 1, 'sedes': 0, 'categorias': 71, 'dominios': 2000, 'usuarios': 0, 'historial': 150000}
+2026-08-26 16:23:57 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 16:23:57 [INFO] [root]: Fecha 2026-08-20 procesada con éxito. Total registros: 152072
+2026-08-26 16:23:57 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 16:23:57 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 16:23:57 [INFO] [webtitan.sync]:  Fecha: 2026-08-21 | Cliente ID: 18197
+2026-08-26 16:23:57 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 16:23:58 [INFO] [webtitan.sync]: Resumen general guardado: 1919554 solicitudes (1814547 permitidas, 105007 bloqueadas)
+2026-08-26 16:23:59 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 70 registros.
+2026-08-26 16:24:15 [WARNING] [webtitan.sync]: Dominios allowed no disponibles: GET /users/18197/stats/domains/allowed -> HTTP 503: {"code":503,"error":"An error has occurred!"}
+2026-08-26 16:24:24 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 2000 registros.
+2026-08-26 16:24:25 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-21...
+2026-08-26 16:24:57 [INFO] [webtitan.sync]: Progreso historial 2026-08-21: 10000 / 1919554 registros procesados.
+2026-08-26 16:25:29 [INFO] [webtitan.sync]: Progreso historial 2026-08-21: 20000 / 1919554 registros procesados.
+2026-08-26 16:25:59 [INFO] [webtitan.sync]: Progreso historial 2026-08-21: 30000 / 1919554 registros procesados.
+2026-08-26 16:26:34 [INFO] [webtitan.sync]: Progreso historial 2026-08-21: 40000 / 1919554 registros procesados.
+2026-08-26 16:27:05 [INFO] [webtitan.sync]: Progreso historial 2026-08-21: 50000 / 1919554 registros procesados.
+2026-08-26 16:27:37 [INFO] [webtitan.sync]: Progreso historial 2026-08-21: 60000 / 1919554 registros procesados.
+2026-08-26 16:28:16 [INFO] [webtitan.sync]: Progreso historial 2026-08-21: 70000 / 1919554 registros procesados.
+2026-08-26 16:28:51 [INFO] [webtitan.sync]: Progreso historial 2026-08-21: 80000 / 1919554 registros procesados.
+2026-08-26 16:29:31 [INFO] [webtitan.sync]: Progreso historial 2026-08-21: 90000 / 1919554 registros procesados.
+2026-08-26 16:30:13 [INFO] [webtitan.sync]: Progreso historial 2026-08-21: 100000 / 1919554 registros procesados.
+2026-08-26 16:30:51 [INFO] [webtitan.sync]: Progreso historial 2026-08-21: 110000 / 1919554 registros procesados.
+2026-08-26 16:31:37 [INFO] [webtitan.sync]: Progreso historial 2026-08-21: 120000 / 1919554 registros procesados.
+2026-08-26 16:32:22 [INFO] [webtitan.sync]: Progreso historial 2026-08-21: 130000 / 1919554 registros procesados.
+2026-08-26 16:33:05 [INFO] [webtitan.sync]: Progreso historial 2026-08-21: 140000 / 1919554 registros procesados.
+2026-08-26 16:33:49 [INFO] [webtitan.sync]: Progreso historial 2026-08-21: 150000 / 1919554 registros procesados.
+2026-08-26 16:33:49 [INFO] [webtitan.sync]: Historial completado: 150000 registros guardados en PostgreSQL.
+2026-08-26 16:33:49 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 16:33:49 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-21: {'resumen': 1, 'sedes': 0, 'categorias': 70, 'dominios': 2000, 'usuarios': 0, 'historial': 150000}
+2026-08-26 16:33:49 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 16:33:49 [INFO] [root]: Fecha 2026-08-21 procesada con éxito. Total registros: 152071
+2026-08-26 16:33:49 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 16:33:49 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 16:33:49 [INFO] [webtitan.sync]:  Fecha: 2026-08-22 | Cliente ID: 18197
+2026-08-26 16:33:49 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 16:33:50 [INFO] [webtitan.sync]: Resumen general guardado: 1722028 solicitudes (1624092 permitidas, 97936 bloqueadas)
+2026-08-26 16:33:51 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 69 registros.
+2026-08-26 16:34:06 [WARNING] [webtitan.sync]: Dominios allowed no disponibles: GET /users/18197/stats/domains/allowed -> HTTP 503: {"code":503,"error":"An error has occurred!"}
+2026-08-26 16:34:19 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 2000 registros.
+2026-08-26 16:34:20 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-22...
+2026-08-26 16:34:45 [INFO] [webtitan.sync]: Progreso historial 2026-08-22: 10000 / 1722028 registros procesados.
+2026-08-26 16:35:13 [INFO] [webtitan.sync]: Progreso historial 2026-08-22: 20000 / 1722028 registros procesados.
+2026-08-26 16:35:44 [INFO] [webtitan.sync]: Progreso historial 2026-08-22: 30000 / 1722028 registros procesados.
+2026-08-26 16:36:14 [INFO] [webtitan.sync]: Progreso historial 2026-08-22: 40000 / 1722028 registros procesados.
+2026-08-26 16:36:49 [INFO] [webtitan.sync]: Progreso historial 2026-08-22: 50000 / 1722028 registros procesados.
+2026-08-26 16:37:23 [INFO] [webtitan.sync]: Progreso historial 2026-08-22: 60000 / 1722028 registros procesados.
+2026-08-26 16:37:35 [ERROR] [webtitan.sync]: Error sincronizando historial detallado: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+Traceback (most recent call last):
+  File "C:\Gob\NYO\Webtitan\.venv\Lib\site-packages\urllib3\connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "C:\Gob\NYO\Webtitan\.venv\Lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "C:\Gob\NYO\Webtitan\.venv\Lib\site-packages\urllib3\connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+  File "C:\Users\Infraestructurati\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 1459, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\Infraestructurati\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 336, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Infraestructurati\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 305, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+                             " response")
+http.client.RemoteDisconnected: Remote end closed connection without response
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Gob\NYO\Webtitan\.venv\Lib\site-packages\requests\adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "C:\Gob\NYO\Webtitan\.venv\Lib\site-packages\urllib3\connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "C:\Gob\NYO\Webtitan\.venv\Lib\site-packages\urllib3\util\retry.py", line 498, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Gob\NYO\Webtitan\.venv\Lib\site-packages\urllib3\util\util.py", line 38, in reraise
+    raise value.with_traceback(tb)
+  File "C:\Gob\NYO\Webtitan\.venv\Lib\site-packages\urllib3\connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "C:\Gob\NYO\Webtitan\.venv\Lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "C:\Gob\NYO\Webtitan\.venv\Lib\site-packages\urllib3\connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+  File "C:\Users\Infraestructurati\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 1459, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\Infraestructurati\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 336, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Infraestructurati\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 305, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+                             " response")
+urllib3.exceptions.ProtocolError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Gob\NYO\Webtitan\src\sync_service.py", line 174, in sync_date
+    page_res = self.client.get_history_page(
+        date_str=date_str,
+    ...<3 lines>...
+        limit=limit,
+    )
+  File "C:\Gob\NYO\Webtitan\src\api_client.py", line 275, in get_history_page
+    return self.api_get(path, params={"offset": offset, "limit": limit, "order_dir": "asc"})
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Gob\NYO\Webtitan\src\api_client.py", line 150, in api_get
+    r = self.session.get(
+        url,
+    ...<2 lines>...
+        timeout=120,
+    )
+  File "C:\Gob\NYO\Webtitan\.venv\Lib\site-packages\requests\sessions.py", line 671, in get
+    return self.request("GET", url, params=params, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Gob\NYO\Webtitan\.venv\Lib\site-packages\requests\sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Gob\NYO\Webtitan\.venv\Lib\site-packages\requests\sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Gob\NYO\Webtitan\.venv\Lib\site-packages\requests\adapters.py", line 711, in send
+    raise ConnectionError(err, request=request)
+requests.exceptions.ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-08-26 16:37:35 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 16:37:35 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-22: {'resumen': 1, 'sedes': 0, 'categorias': 69, 'dominios': 2000, 'usuarios': 0, 'historial': 0}
+2026-08-26 16:37:35 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 16:37:35 [INFO] [root]: Fecha 2026-08-22 procesada con éxito. Total registros: 2070
+2026-08-26 16:37:35 [INFO] [root]: Proceso ETL completado. Registros totales procesados: 457286
+2026-08-26 17:04:39 [INFO] [root]: Fechas a procesar (2): ['2026-08-23', '2026-08-24']
+2026-08-26 17:04:39 [INFO] [webtitan.auth]: Access token vigente en archivo de tokens.
+2026-08-26 17:04:39 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:04:39 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 17:04:39 [INFO] [webtitan.sync]:  Fecha: 2026-08-23 | Cliente ID: 18197
+2026-08-26 17:04:39 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:04:41 [INFO] [webtitan.sync]: Resumen general guardado: 1202291 solicitudes (1139094 permitidas, 63197 bloqueadas)
+2026-08-26 17:04:43 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 67 registros.
+2026-08-26 17:04:58 [WARNING] [webtitan.sync]: Dominios allowed no disponibles: GET /users/18197/stats/domains/allowed -> HTTP 503: {"code":503,"error":"An error has occurred!"}
+2026-08-26 17:05:04 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 1813 registros.
+2026-08-26 17:05:04 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-23...
+2026-08-26 17:05:37 [INFO] [webtitan.sync]: Progreso historial 2026-08-23: 10000 / 1202291 registros procesados.
+2026-08-26 17:06:06 [INFO] [webtitan.sync]: Progreso historial 2026-08-23: 20000 / 1202291 registros procesados.
+2026-08-26 17:06:38 [INFO] [webtitan.sync]: Progreso historial 2026-08-23: 30000 / 1202291 registros procesados.
+2026-08-26 17:07:07 [INFO] [webtitan.sync]: Progreso historial 2026-08-23: 40000 / 1202291 registros procesados.
+2026-08-26 17:07:42 [INFO] [webtitan.sync]: Progreso historial 2026-08-23: 50000 / 1202291 registros procesados.
+2026-08-26 17:08:13 [INFO] [webtitan.sync]: Progreso historial 2026-08-23: 60000 / 1202291 registros procesados.
+2026-08-26 17:08:47 [INFO] [webtitan.sync]: Progreso historial 2026-08-23: 70000 / 1202291 registros procesados.
+2026-08-26 17:09:24 [INFO] [webtitan.sync]: Progreso historial 2026-08-23: 80000 / 1202291 registros procesados.
+2026-08-26 17:10:01 [INFO] [webtitan.sync]: Progreso historial 2026-08-23: 90000 / 1202291 registros procesados.
+2026-08-26 17:10:39 [INFO] [webtitan.sync]: Progreso historial 2026-08-23: 100000 / 1202291 registros procesados.
+2026-08-26 17:11:17 [INFO] [webtitan.sync]: Progreso historial 2026-08-23: 110000 / 1202291 registros procesados.
+2026-08-26 17:11:58 [INFO] [webtitan.sync]: Progreso historial 2026-08-23: 120000 / 1202291 registros procesados.
+2026-08-26 17:12:40 [INFO] [webtitan.sync]: Progreso historial 2026-08-23: 130000 / 1202291 registros procesados.
+2026-08-26 17:13:27 [INFO] [webtitan.sync]: Progreso historial 2026-08-23: 140000 / 1202291 registros procesados.
+2026-08-26 17:14:09 [INFO] [webtitan.sync]: Progreso historial 2026-08-23: 150000 / 1202291 registros procesados.
+2026-08-26 17:14:09 [INFO] [webtitan.sync]: Historial completado: 150000 registros guardados en PostgreSQL.
+2026-08-26 17:14:09 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:14:09 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-23: {'resumen': 1, 'sedes': 0, 'categorias': 67, 'dominios': 1813, 'usuarios': 0, 'historial': 150000}
+2026-08-26 17:14:09 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:14:09 [INFO] [root]: Fecha 2026-08-23 procesada con éxito. Total registros: 151881
+2026-08-26 17:14:09 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:14:09 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 17:14:09 [INFO] [webtitan.sync]:  Fecha: 2026-08-24 | Cliente ID: 18197
+2026-08-26 17:14:09 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:14:11 [INFO] [webtitan.sync]: Resumen general guardado: 1799292 solicitudes (1698246 permitidas, 101046 bloqueadas)
+2026-08-26 17:14:14 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 69 registros.
+2026-08-26 17:14:30 [WARNING] [webtitan.sync]: Dominios allowed no disponibles: GET /users/18197/stats/domains/allowed -> HTTP 503: {"code":503,"error":"An error has occurred!"}
+2026-08-26 17:14:40 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 2000 registros.
+2026-08-26 17:14:41 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-08-24...
+2026-08-26 17:15:07 [INFO] [webtitan.sync]: Progreso historial 2026-08-24: 10000 / 1799330 registros procesados.
+2026-08-26 17:15:31 [INFO] [webtitan.sync]: Progreso historial 2026-08-24: 20000 / 1799330 registros procesados.
+2026-08-26 17:15:57 [INFO] [webtitan.sync]: Progreso historial 2026-08-24: 30000 / 1799330 registros procesados.
+2026-08-26 17:16:27 [INFO] [webtitan.sync]: Progreso historial 2026-08-24: 40000 / 1799330 registros procesados.
+2026-08-26 17:16:57 [INFO] [webtitan.sync]: Progreso historial 2026-08-24: 50000 / 1799330 registros procesados.
+2026-08-26 17:17:29 [INFO] [webtitan.sync]: Progreso historial 2026-08-24: 60000 / 1799330 registros procesados.
+2026-08-26 17:18:02 [INFO] [webtitan.sync]: Progreso historial 2026-08-24: 70000 / 1799330 registros procesados.
+2026-08-26 17:18:38 [INFO] [webtitan.sync]: Progreso historial 2026-08-24: 80000 / 1799330 registros procesados.
+2026-08-26 17:19:13 [INFO] [webtitan.sync]: Progreso historial 2026-08-24: 90000 / 1799330 registros procesados.
+2026-08-26 17:19:50 [INFO] [webtitan.sync]: Progreso historial 2026-08-24: 100000 / 1799330 registros procesados.
+2026-08-26 17:20:30 [INFO] [webtitan.sync]: Progreso historial 2026-08-24: 110000 / 1799330 registros procesados.
+2026-08-26 17:21:11 [INFO] [webtitan.sync]: Progreso historial 2026-08-24: 120000 / 1799330 registros procesados.
+2026-08-26 17:21:53 [INFO] [webtitan.sync]: Progreso historial 2026-08-24: 130000 / 1799330 registros procesados.
+2026-08-26 17:22:38 [INFO] [webtitan.sync]: Progreso historial 2026-08-24: 140000 / 1799330 registros procesados.
+2026-08-26 17:23:22 [INFO] [webtitan.sync]: Progreso historial 2026-08-24: 150000 / 1799330 registros procesados.
+2026-08-26 17:23:23 [INFO] [webtitan.sync]: Historial completado: 150000 registros guardados en PostgreSQL.
+2026-08-26 17:23:23 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:23:23 [INFO] [webtitan.sync]:  Sincronización completada para 2026-08-24: {'resumen': 1, 'sedes': 0, 'categorias': 69, 'dominios': 2000, 'usuarios': 0, 'historial': 150000}
+2026-08-26 17:23:23 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:23:23 [INFO] [root]: Fecha 2026-08-24 procesada con éxito. Total registros: 152070
+2026-08-26 17:23:23 [INFO] [root]: Proceso ETL completado. Registros totales procesados: 303951
+2026-08-26 17:24:55 [INFO] [root]: Fechas a procesar (10): ['2026-07-01', '2026-07-02', '2026-07-03', '2026-07-04', '2026-07-05', '2026-07-06', '2026-07-07', '2026-07-08', '2026-07-09', '2026-07-10']
+2026-08-26 17:24:55 [INFO] [webtitan.auth]: Access token vigente en archivo de tokens.
+2026-08-26 17:24:55 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:24:55 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 17:24:55 [INFO] [webtitan.sync]:  Fecha: 2026-07-01 | Cliente ID: 18197
+2026-08-26 17:24:55 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:24:57 [INFO] [webtitan.sync]: Resumen general guardado: 1574895 solicitudes (1485279 permitidas, 89616 bloqueadas)
+2026-08-26 17:24:58 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 17:25:01 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 17:25:03 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-01...
+2026-08-26 17:25:03 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 17:25:03 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:03 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-01: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 17:25:03 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:03 [INFO] [root]: Fecha 2026-07-01 procesada con éxito. Total registros: 1
+2026-08-26 17:25:03 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:03 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 17:25:03 [INFO] [webtitan.sync]:  Fecha: 2026-07-02 | Cliente ID: 18197
+2026-08-26 17:25:03 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:04 [INFO] [webtitan.sync]: Resumen general guardado: 1545374 solicitudes (1445040 permitidas, 100334 bloqueadas)
+2026-08-26 17:25:05 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 17:25:06 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 17:25:07 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-02...
+2026-08-26 17:25:08 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 17:25:08 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:08 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-02: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 17:25:08 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:08 [INFO] [root]: Fecha 2026-07-02 procesada con éxito. Total registros: 1
+2026-08-26 17:25:08 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:08 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 17:25:08 [INFO] [webtitan.sync]:  Fecha: 2026-07-03 | Cliente ID: 18197
+2026-08-26 17:25:08 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:08 [INFO] [webtitan.sync]: Resumen general guardado: 1305181 solicitudes (1223838 permitidas, 81343 bloqueadas)
+2026-08-26 17:25:10 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 17:25:11 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 17:25:12 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-03...
+2026-08-26 17:25:13 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 17:25:13 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:13 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-03: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 17:25:13 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:13 [INFO] [root]: Fecha 2026-07-03 procesada con éxito. Total registros: 1
+2026-08-26 17:25:13 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:13 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 17:25:13 [INFO] [webtitan.sync]:  Fecha: 2026-07-04 | Cliente ID: 18197
+2026-08-26 17:25:13 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:13 [INFO] [webtitan.sync]: Resumen general guardado: 2284796 solicitudes (2189576 permitidas, 95220 bloqueadas)
+2026-08-26 17:25:15 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 17:25:16 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 17:25:17 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-04...
+2026-08-26 17:25:17 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 17:25:17 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:17 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-04: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 17:25:17 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:17 [INFO] [root]: Fecha 2026-07-04 procesada con éxito. Total registros: 1
+2026-08-26 17:25:17 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:17 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 17:25:17 [INFO] [webtitan.sync]:  Fecha: 2026-07-05 | Cliente ID: 18197
+2026-08-26 17:25:17 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:18 [INFO] [webtitan.sync]: Resumen general guardado: 1206934 solicitudes (1129114 permitidas, 77820 bloqueadas)
+2026-08-26 17:25:20 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 17:25:21 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 17:25:22 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-05...
+2026-08-26 17:25:22 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 17:25:22 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:22 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-05: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 17:25:22 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:22 [INFO] [root]: Fecha 2026-07-05 procesada con éxito. Total registros: 1
+2026-08-26 17:25:22 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:22 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 17:25:22 [INFO] [webtitan.sync]:  Fecha: 2026-07-06 | Cliente ID: 18197
+2026-08-26 17:25:22 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:23 [INFO] [webtitan.sync]: Resumen general guardado: 1616780 solicitudes (1519622 permitidas, 97158 bloqueadas)
+2026-08-26 17:25:24 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 17:25:25 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 17:25:26 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-06...
+2026-08-26 17:25:27 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 17:25:27 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:27 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-06: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 17:25:27 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:27 [INFO] [root]: Fecha 2026-07-06 procesada con éxito. Total registros: 1
+2026-08-26 17:25:27 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:27 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 17:25:27 [INFO] [webtitan.sync]:  Fecha: 2026-07-07 | Cliente ID: 18197
+2026-08-26 17:25:27 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:27 [INFO] [webtitan.sync]: Resumen general guardado: 1791104 solicitudes (1664637 permitidas, 126467 bloqueadas)
+2026-08-26 17:25:28 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 17:25:29 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 17:25:30 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-07...
+2026-08-26 17:25:31 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 17:25:31 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:31 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-07: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 17:25:31 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:31 [INFO] [root]: Fecha 2026-07-07 procesada con éxito. Total registros: 1
+2026-08-26 17:25:31 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:31 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 17:25:31 [INFO] [webtitan.sync]:  Fecha: 2026-07-08 | Cliente ID: 18197
+2026-08-26 17:25:31 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:33 [INFO] [webtitan.sync]: Resumen general guardado: 1619447 solicitudes (1519610 permitidas, 99837 bloqueadas)
+2026-08-26 17:25:35 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 17:25:36 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 17:25:36 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-08...
+2026-08-26 17:25:37 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 17:25:37 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:37 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-08: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 17:25:37 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:37 [INFO] [root]: Fecha 2026-07-08 procesada con éxito. Total registros: 1
+2026-08-26 17:25:37 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:37 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 17:25:37 [INFO] [webtitan.sync]:  Fecha: 2026-07-09 | Cliente ID: 18197
+2026-08-26 17:25:37 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:37 [INFO] [webtitan.sync]: Resumen general guardado: 1731366 solicitudes (1620661 permitidas, 110705 bloqueadas)
+2026-08-26 17:25:39 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 17:25:40 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 17:25:40 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-09...
+2026-08-26 17:25:41 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 17:25:41 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:41 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-09: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 17:25:41 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:41 [INFO] [root]: Fecha 2026-07-09 procesada con éxito. Total registros: 1
+2026-08-26 17:25:41 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:41 [INFO] [webtitan.sync]:  Iniciando sincronización WebTitan -> PostgreSQL
+2026-08-26 17:25:41 [INFO] [webtitan.sync]:  Fecha: 2026-07-10 | Cliente ID: 18197
+2026-08-26 17:25:41 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:41 [INFO] [webtitan.sync]: Resumen general guardado: 1776892 solicitudes (1675945 permitidas, 100947 bloqueadas)
+2026-08-26 17:25:44 [INFO] [webtitan.sync]: Categorías estadísticas sincronizadas: 0 registros.
+2026-08-26 17:25:45 [INFO] [webtitan.sync]: Dominios estadísticos sincronizados: 0 registros.
+2026-08-26 17:25:45 [INFO] [webtitan.sync]: Iniciando descarga e inserción de historial para 2026-07-10...
+2026-08-26 17:25:46 [INFO] [webtitan.sync]: Historial completado: 0 registros guardados en PostgreSQL.
+2026-08-26 17:25:46 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:46 [INFO] [webtitan.sync]:  Sincronización completada para 2026-07-10: {'resumen': 1, 'sedes': 0, 'categorias': 0, 'dominios': 0, 'usuarios': 0, 'historial': 0}
+2026-08-26 17:25:46 [INFO] [webtitan.sync]: ============================================================
+2026-08-26 17:25:46 [INFO] [root]: Fecha 2026-07-10 procesada con éxito. Total registros: 1
+2026-08-26 17:25:46 [INFO] [root]: Proceso ETL completado. Registros totales procesados: 10
